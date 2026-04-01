@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.tools/
+.vercel/
+vite.log
+vite.err
+npm-debug.log*
